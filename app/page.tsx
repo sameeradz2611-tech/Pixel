@@ -206,6 +206,7 @@ export default function Home() {
             <a href="#pricing">Pricing</a>
             <Link href="/about">About</Link>
             <a href="#contact">Contact</a>
+            <Link href="/workflow-automation">Workflow Automation</Link>
           </nav>
           <a className="button button-small nav-cta" href="#pricing">
             Start free trial
@@ -223,6 +224,7 @@ export default function Home() {
               <a href="#pricing">Pricing</a>
               <Link href="/about">About</Link>
               <a href="#contact">Contact</a>
+              <Link href="/workflow-automation">Workflow Automation</Link>
             </nav>
           </details>
         </div>
@@ -426,6 +428,7 @@ export default function Home() {
               <a href="#features">Support</a>
               <a href="#pricing">Pricing</a>
               <a href="#contact">Affiliate</a>
+              <Link href="/workflow-automation">Workflow Automation</Link>
             </div>
             <div>
               <h2>Resources</h2>
