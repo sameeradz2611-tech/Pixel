@@ -205,6 +205,7 @@ export default function Home() {
             <a href="#testimonials">Testimonials</a>
             <a href="#pricing">Pricing</a>
             <Link href="/about">About</Link>
+            <a href="#contact">Contact</a>
           </nav>
           <a className="button button-small nav-cta" href="#pricing">
             Start free trial

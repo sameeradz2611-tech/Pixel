@@ -77,7 +77,7 @@ export default function AboutPage() {
           <Link className="brand" href="/" aria-label="Pixels home">
             <Image src="/logo.svg" alt="pixels" width={104} height={34} priority />
           </Link>
-          <nav className="desktop-nav" aria-label="Main navigation">
+          <nav className="desktop-nav contact-wide-nav" aria-label="Main navigation">
             <Link href="/">Home</Link>
             <Link href="/#features">Features</Link>
             <Link href="/#testimonials">Testimonials</Link>
@@ -85,6 +85,7 @@ export default function AboutPage() {
             <Link className="active-nav-link" href="/about" aria-current="page">
               About
             </Link>
+            <Link href="/contact">Contact</Link>
           </nav>
           <Link className="button button-small nav-cta" href="/#pricing">
             Start free trial
@@ -101,7 +102,7 @@ export default function AboutPage() {
               <Link href="/#testimonials">Testimonials</Link>
               <Link href="/#pricing">Pricing</Link>
               <Link href="/about">About</Link>
-              <Link href="/#contact">Contact</Link>
+              <Link href="/contact">Contact</Link>
             </nav>
           </details>
         </div>
@@ -270,7 +271,7 @@ export default function AboutPage() {
             <Link className="button about-cta-primary" href="/#pricing">
               Start Your Free Trial
             </Link>
-            <Link className="button button-outline" href="/#contact">
+            <Link className="button button-outline" href="/contact">
               Contact Our Team
             </Link>
           </div>
@@ -296,7 +297,7 @@ export default function AboutPage() {
               <h2>Company</h2>
               <Link href="/about">About us</Link>
               <Link href="/#testimonials">Testimonials</Link>
-              <Link href="/#contact">Contact</Link>
+              <Link href="/contact">Contact</Link>
             </div>
             <div>
               <h2>Legal</h2>
