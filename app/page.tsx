@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import ContactForm from "./contact-form";
 
 const features: {
@@ -203,6 +204,7 @@ export default function Home() {
             <a href="#features">Features</a>
             <a href="#testimonials">Testimonials</a>
             <a href="#pricing">Pricing</a>
+            <Link href="/about">About</Link>
           </nav>
           <a className="button button-small nav-cta" href="#pricing">
             Start free trial
@@ -218,6 +220,7 @@ export default function Home() {
               <a href="#features">Features</a>
               <a href="#testimonials">Testimonials</a>
               <a href="#pricing">Pricing</a>
+              <Link href="/about">About</Link>
               <a href="#contact">Contact</a>
             </nav>
           </details>
@@ -425,11 +428,11 @@ export default function Home() {
             </div>
             <div>
               <h2>Resources</h2>
-              <a href="#home">Company</a>
+              <Link href="/about">Company</Link>
               <a href="#features">Blogs</a>
               <a href="#testimonials">Community</a>
               <a href="#contact">Careers</a>
-              <a href="#contact">About</a>
+              <Link href="/about">About us</Link>
             </div>
             <div>
               <h2>Legal</h2>
