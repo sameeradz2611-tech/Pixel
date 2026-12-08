@@ -26,7 +26,7 @@ const topics = [
     description: "Partnership ideas, feedback, or anything else—there’s room for it here.",
   },
 ];
-
+/*its a return value*/
 export default function ContactPage() {
   return (
     <>
