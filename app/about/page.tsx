@@ -77,7 +77,7 @@ export default function AboutPage() {
           <Link className="brand" href="/" aria-label="Pixels home">
             <Image src="/logo.svg" alt="pixels" width={104} height={34} priority />
           </Link>
-          <nav className="desktop-nav contact-wide-nav" aria-label="Main navigation">
+          <nav className="desktop-nav workflow-nav" aria-label="Main navigation">
             <Link href="/">Home</Link>
             <Link href="/#features">Features</Link>
             <Link href="/#testimonials">Testimonials</Link>
@@ -86,6 +86,7 @@ export default function AboutPage() {
               About
             </Link>
             <Link href="/contact">Contact</Link>
+            <Link href="/team-collaboration">Team Collaboration</Link>
           </nav>
           <Link className="button button-small nav-cta" href="/#pricing">
             Start free trial
@@ -103,6 +104,7 @@ export default function AboutPage() {
               <Link href="/#pricing">Pricing</Link>
               <Link href="/about">About</Link>
               <Link href="/contact">Contact</Link>
+              <Link href="/team-collaboration">Team Collaboration</Link>
             </nav>
           </details>
         </div>
@@ -290,6 +292,7 @@ export default function AboutPage() {
             <div>
               <h2>Product</h2>
               <Link href="/">Home</Link>
+              <Link href="/team-collaboration">Team Collaboration</Link>
               <Link href="/#features">Features</Link>
               <Link href="/#pricing">Pricing</Link>
             </div>

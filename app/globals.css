@@ -2632,6 +2632,23 @@ button {
   background: var(--pink-500);
 }
 
+.dashboard-task-row .dashboard-activity-dot {
+  width: 8px;
+  height: 8px;
+  margin-left: 3px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--pink-400);
+}
+
+.dashboard-task-row .activity-dot-blue {
+  background: #75a8fa;
+}
+
+.dashboard-task-row .activity-dot-green {
+  background: #65d9a0;
+}
+
 .workflow-section {
   width: min(100%, 1440px);
   margin: 0 auto;

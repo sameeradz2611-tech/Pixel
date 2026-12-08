@@ -308,6 +308,7 @@ export default function Home() {
           <nav className="desktop-nav workflow-nav" aria-label="Main navigation">
             <Link href="/">Home</Link>
             <Link href="/workflow-automation" aria-current="page">Workflow Automation</Link>
+            <Link href="/team-collaboration">Team Collaboration</Link>
             <Link href="#features">Features</Link>
             <Link href="#how-it-works">How it works</Link>
             <Link href="#benefits">Benefits</Link>
@@ -325,6 +326,7 @@ export default function Home() {
             <nav aria-label="Mobile navigation">
               <Link href="/">Home</Link>
               <Link href="/workflow-automation" aria-current="page">Workflow Automation</Link>
+              <Link href="/team-collaboration">Team Collaboration</Link>
               <Link href="#features">Features</Link>
               <Link href="#how-it-works">How it works</Link>
               <Link href="#benefits">Benefits</Link>
@@ -552,6 +554,7 @@ export default function Home() {
             <div>
               <h2>Product</h2>
               <Link href="/workflow-automation" aria-current="page">Workflow Automation</Link>
+              <Link href="/team-collaboration">Team Collaboration</Link>
               <Link href="/#features">Features</Link>
               <Link href="/#how-it-works">How it works</Link>
               <Link href="/#benefits">Benefits</Link>
