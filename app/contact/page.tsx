@@ -39,7 +39,6 @@ export default function ContactPage() {
             <Link href="/">Home</Link>
             <Link href="/#features">Features</Link>
             <Link href="/#testimonials">Testimonials</Link>
-            <Link href="/#pricing">Pricing</Link>
             <Link href="/about">About</Link>
             <Link className="active-nav-link" href="/contact" aria-current="page">
               Contact
@@ -59,7 +58,6 @@ export default function ContactPage() {
               <Link href="/">Home</Link>
               <Link href="/#features">Features</Link>
               <Link href="/#testimonials">Testimonials</Link>
-              <Link href="/#pricing">Pricing</Link>
               <Link href="/about">About</Link>
               <Link href="/contact" aria-current="page">
                 Contact

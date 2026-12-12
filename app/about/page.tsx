@@ -81,7 +81,6 @@ export default function AboutPage() {
             <Link href="/">Home</Link>
             <Link href="/#features">Features</Link>
             <Link href="/#testimonials">Testimonials</Link>
-            <Link href="/#pricing">Pricing</Link>
             <Link className="active-nav-link" href="/about" aria-current="page">
               About
             </Link>
@@ -101,7 +100,6 @@ export default function AboutPage() {
               <Link href="/">Home</Link>
               <Link href="/#features">Features</Link>
               <Link href="/#testimonials">Testimonials</Link>
-              <Link href="/#pricing">Pricing</Link>
               <Link href="/about">About</Link>
               <Link href="/contact">Contact</Link>
               <Link href="/team-collaboration">Team Collaboration</Link>

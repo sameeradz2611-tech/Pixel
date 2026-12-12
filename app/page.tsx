@@ -203,7 +203,6 @@ export default function Home() {
             <a href="#home">Home</a>
             <a href="#features">Features</a>
             <a href="#testimonials">Testimonials</a>
-            <a href="#pricing">Pricing</a>
             <Link href="/about">About</Link>
             <a href="#contact">Contact</a>
             <Link href="/workflow-automation">Workflow Automation</Link>
@@ -222,7 +221,6 @@ export default function Home() {
               <a href="#home">Home</a>
               <a href="#features">Features</a>
               <a href="#testimonials">Testimonials</a>
-              <a href="#pricing">Pricing</a>
               <Link href="/about">About</Link>
               <a href="#contact">Contact</a>
               <Link href="/workflow-automation">Workflow Automation</Link>
